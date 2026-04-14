@@ -1,0 +1,11 @@
+{
+  "name": "sobakistan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Собакистан — временная ссылка на текст",
+  "scripts": {
+    "start": "node server.js",
+    "smoke": "node scripts/smoke.js",
+    "loadtest": "node scripts/load-test.js"
+  }
+}

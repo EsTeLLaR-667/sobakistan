@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Собакистан — временная ссылка на текст</title>
+    <meta name="description" content="Собакистан: быстрый обмен текстом через временную ссылку на 3 часа." />
+    <link rel="icon" type="image/png" href="/image/logo.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="brand">
+      <img src="/image/logo.png" alt="Собакистан" class="brand-logo" />
+    </header>
+
+    <main class="wrap">
+      <section class="card" id="create-screen">
+        <p class="eyebrow">Собакистан</p>
+        <h1>Временная ссылка на текст</h1>
+        <p class="sub">Ссылка живёт 3 часа и открывается сколько угодно раз до истечения срока.</p>
+
+        <label for="share-input" class="label">Ваш текст</label>
+        <textarea id="share-input" placeholder="Вставьте текст или JSON..." maxlength="100000"></textarea>
+        <p class="meta" id="byte-counter">0 / 100 KB</p>
+
+        <button id="create-btn" class="primary">Создать ссылку</button>
+        <p id="status" class="status" aria-live="polite"></p>
+
+        <section id="result" class="result hidden" aria-live="polite">
+          <p class="result-label">Ваша ссылка</p>
+          <div class="result-row">
+            <input id="result-link" type="text" readonly />
+            <button id="copy-btn" class="secondary">Скопировать</button>
+          </div>
+          <p class="hint">Ссылка удаляется автоматически через 3 часа.</p>
+        </section>
+      </section>
+
+      <section class="card hidden" id="view-screen">
+        <p class="eyebrow">Собакистан</p>
+        <h1>Содержимое ссылки</h1>
+        <p class="sub" id="view-meta">Загрузка...</p>
+        <pre id="shared-text" class="shared"></pre>
+        <p id="view-error" class="status error"></p>
+        <a href="/" class="back-link">← Создать новую ссылку</a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>Собакистан · государство игр и подписок</span>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
